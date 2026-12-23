@@ -44,7 +44,7 @@
     "ioredis": "^6.0.0",
     "jsonwebtoken": "^9.0.3",
     "nodemailer": "^10.0.13",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "zod": "^3.25.76"
   },
   "devDependencies": {
